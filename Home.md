@@ -1,3 +1,3 @@
-[Creative Brief](Creative Brief)
-[Architecture](Architecture)
+* [Creative Brief](Creative Brief)
+* [Architecture](Architecture)
 
