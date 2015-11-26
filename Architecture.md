@@ -1,2 +1,2 @@
-Twitter - #cantwalkpdx hashtag
-Ushahidi - twitter aggregation
+* Twitter - #cantwalkpdx hashtag
+* Ushahidi - twitter aggregation
