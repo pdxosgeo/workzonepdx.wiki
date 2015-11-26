@@ -1,7 +1,2 @@
-# Creative Brief
+[Creative Brief](Creative Brief)
 
-## Project Goals
-
-## Measure of Success
-
-## Inspiration
